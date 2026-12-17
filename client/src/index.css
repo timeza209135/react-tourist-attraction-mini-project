@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Noto Sans Thai", sans-serif;
+  background: #ffffff;
+}
+
+button {
+  cursor: pointer;
+}
